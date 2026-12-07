@@ -1,6 +1,6 @@
 {
   "source": "SNE-EC（グループSNE公式アンテナショップ） https://sne-ec.com/category/item/murdermystery/",
-  "fetchedAt": "2026-11-30",
+  "fetchedAt": "2026-12-07",
   "note": "価格はSNE-EC表示の税込価格。在庫状況・Amazon等の実売価格は自動取得できなかったため、検索リンクのみ掲載しています。mdmsScore/mdmsReviewCountはマダミス.jp(https://mdms.jp/)掲載の評価点(5点満点)・評価件数です。個別ページが無い/未登録の作品はnullです。★評価と「プレイ済み」チェックはブラウザのローカル保存（自分専用）。",
   "items": [
     {
@@ -76,7 +76,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2026/08/m077-01_01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/11206",
       "mdmsScore": 3.9,
-      "mdmsReviewCount": 127
+      "mdmsReviewCount": 132
     },
     {
       "code": "M075",
@@ -105,8 +105,8 @@
       "amazonUrl": "https://www.amazon.co.jp/s?k=Re%EF%BC%9A%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%9E%E3%83%BC%E3%83%80%E3%83%BC%20%E7%AC%AC%EF%BC%93%E9%83%A8",
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2026/06/m068-03_01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/11068",
-      "mdmsScore": 3.7,
-      "mdmsReviewCount": 83
+      "mdmsScore": 3.6,
+      "mdmsReviewCount": 87
     },
     {
       "code": "M073",
@@ -136,7 +136,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2026/04/m054-04.png",
       "mdmsUrl": "https://mdms.jp/scenarios/7551",
       "mdmsScore": 4.5,
-      "mdmsReviewCount": 213
+      "mdmsReviewCount": 214
     },
     {
       "code": "M071",
@@ -166,7 +166,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2026/02/m068-02.png",
       "mdmsUrl": "https://mdms.jp/scenarios/10798",
       "mdmsScore": 4,
-      "mdmsReviewCount": 71
+      "mdmsReviewCount": 74
     },
     {
       "code": "M030-03",
@@ -196,7 +196,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2026/01/m070-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/10548",
       "mdmsScore": 3.9,
-      "mdmsReviewCount": 202
+      "mdmsReviewCount": 204
     },
     {
       "code": "M054-03",
@@ -211,7 +211,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2026/01/m054-03.jpg",
       "mdmsUrl": "https://mdms.jp/scenarios/10591",
       "mdmsScore": 3.8,
-      "mdmsReviewCount": 28
+      "mdmsReviewCount": 29
     },
     {
       "code": "M068-01",
@@ -241,7 +241,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2025/12/m067-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/10160",
       "mdmsScore": 3.3,
-      "mdmsReviewCount": 188
+      "mdmsReviewCount": 189
     },
     {
       "code": "M065",
@@ -256,7 +256,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2025/10/m065-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/10060",
       "mdmsScore": 3,
-      "mdmsReviewCount": 188
+      "mdmsReviewCount": 189
     },
     {
       "code": "M063",
@@ -286,7 +286,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2025/09/m062-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/1070",
       "mdmsScore": 4,
-      "mdmsReviewCount": 184
+      "mdmsReviewCount": 185
     },
     {
       "code": "M061",
@@ -346,7 +346,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2025/05/m057-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/8122",
       "mdmsScore": 4.1,
-      "mdmsReviewCount": 311
+      "mdmsReviewCount": 312
     },
     {
       "code": "M056",
@@ -361,7 +361,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2025/05/m056-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/8173",
       "mdmsScore": 4.2,
-      "mdmsReviewCount": 249
+      "mdmsReviewCount": 252
     },
     {
       "code": "M055",
@@ -376,7 +376,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2025/04/m055-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/1537",
       "mdmsScore": 3.6,
-      "mdmsReviewCount": 145
+      "mdmsReviewCount": 146
     },
     {
       "code": "M054-01",
@@ -406,7 +406,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2025/03/m052-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/7841",
       "mdmsScore": 3.7,
-      "mdmsReviewCount": 250
+      "mdmsReviewCount": 251
     },
     {
       "code": "M051",
@@ -451,7 +451,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2024/12/m048-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/7764",
       "mdmsScore": 3.3,
-      "mdmsReviewCount": 86
+      "mdmsReviewCount": 87
     },
     {
       "code": "M049",
@@ -466,7 +466,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2024/12/m049-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/7535",
       "mdmsScore": 3.6,
-      "mdmsReviewCount": 281
+      "mdmsReviewCount": 283
     },
     {
       "code": "M046",
@@ -481,7 +481,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2024/10/m046-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/6923",
       "mdmsScore": 3.6,
-      "mdmsReviewCount": 116
+      "mdmsReviewCount": 117
     },
     {
       "code": "M045",
@@ -496,7 +496,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2024/09/m045-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/5230",
       "mdmsScore": 3.8,
-      "mdmsReviewCount": 314
+      "mdmsReviewCount": 315
     },
     {
       "code": "M043",
@@ -511,7 +511,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2024/09/m043-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/5175",
       "mdmsScore": 4.1,
-      "mdmsReviewCount": 318
+      "mdmsReviewCount": 320
     },
     {
       "code": "M041",
@@ -526,7 +526,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2024/05/m041-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/4650",
       "mdmsScore": 4.2,
-      "mdmsReviewCount": 139
+      "mdmsReviewCount": 140
     },
     {
       "code": "M040",
@@ -541,7 +541,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2024/05/m040-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/4002",
       "mdmsScore": 3.8,
-      "mdmsReviewCount": 308
+      "mdmsReviewCount": 309
     },
     {
       "code": "M039",
@@ -556,7 +556,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2024/04/m039-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/3315",
       "mdmsScore": 4,
-      "mdmsReviewCount": 300
+      "mdmsReviewCount": 303
     },
     {
       "code": "M038",
@@ -571,7 +571,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2024/04/m038-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/4726",
       "mdmsScore": 3.8,
-      "mdmsReviewCount": 76
+      "mdmsReviewCount": 78
     },
     {
       "code": "M037",
@@ -586,7 +586,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2024/03/m037-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/3696",
       "mdmsScore": 3.8,
-      "mdmsReviewCount": 368
+      "mdmsReviewCount": 370
     },
     {
       "code": "M034",
@@ -601,7 +601,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2023/12/m034-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/3508",
       "mdmsScore": 3.6,
-      "mdmsReviewCount": 122
+      "mdmsReviewCount": 123
     },
     {
       "code": "M032",
@@ -616,7 +616,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2023/08/m032-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/2643",
       "mdmsScore": 3.9,
-      "mdmsReviewCount": 284
+      "mdmsReviewCount": 285
     },
     {
       "code": "M031",
@@ -631,7 +631,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2023/08/m031-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/909",
       "mdmsScore": 3.5,
-      "mdmsReviewCount": 126
+      "mdmsReviewCount": 127
     },
     {
       "code": "M030-01",
@@ -661,7 +661,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2023/05/M028-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/2330",
       "mdmsScore": 3.9,
-      "mdmsReviewCount": 331
+      "mdmsReviewCount": 332
     },
     {
       "code": "M027",
@@ -691,7 +691,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2023/04/m025-01_1200w_q50.jpg",
       "mdmsUrl": "https://mdms.jp/scenarios/2296",
       "mdmsScore": 4,
-      "mdmsReviewCount": 343
+      "mdmsReviewCount": 344
     },
     {
       "code": "M024",
@@ -706,7 +706,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2023/03/M024-01_01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/2246",
       "mdmsScore": 3.4,
-      "mdmsReviewCount": 159
+      "mdmsReviewCount": 160
     },
     {
       "code": "M022",
@@ -721,7 +721,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2022/10/m022-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/2052",
       "mdmsScore": 3.8,
-      "mdmsReviewCount": 421
+      "mdmsReviewCount": 422
     },
     {
       "code": "M023",
@@ -766,7 +766,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2022/06/m019-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/1869",
       "mdmsScore": 3.7,
-      "mdmsReviewCount": 240
+      "mdmsReviewCount": 244
     },
     {
       "code": "M017",
@@ -781,7 +781,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2022/04/カナリアは歌わない.png",
       "mdmsUrl": "https://mdms.jp/scenarios/1849",
       "mdmsScore": 3.8,
-      "mdmsReviewCount": 181
+      "mdmsReviewCount": 182
     },
     {
       "code": "M018",
@@ -796,7 +796,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2022/04/最果亭の災禍.png",
       "mdmsUrl": "https://mdms.jp/scenarios/83",
       "mdmsScore": 3.9,
-      "mdmsReviewCount": 428
+      "mdmsReviewCount": 432
     },
     {
       "code": "M016",
@@ -811,7 +811,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2022/02/M016-01.png",
       "mdmsUrl": "https://mdms.jp/scenarios/104",
       "mdmsScore": 3.8,
-      "mdmsReviewCount": 307
+      "mdmsReviewCount": 308
     },
     {
       "code": "M015",
@@ -841,7 +841,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2021/12/奇想、アムネジア.png",
       "mdmsUrl": "https://mdms.jp/scenarios/26",
       "mdmsScore": 4.3,
-      "mdmsReviewCount": 432
+      "mdmsReviewCount": 437
     },
     {
       "code": "M013",
@@ -856,7 +856,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2021/11/ウェンディ大人になって.png",
       "mdmsUrl": "https://mdms.jp/scenarios/1001",
       "mdmsScore": 4.5,
-      "mdmsReviewCount": 723
+      "mdmsReviewCount": 724
     },
     {
       "code": "M010",
@@ -901,7 +901,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2021/09/死体と温泉.png",
       "mdmsUrl": "https://mdms.jp/scenarios/918",
       "mdmsScore": 3.4,
-      "mdmsReviewCount": 212
+      "mdmsReviewCount": 214
     },
     {
       "code": "M009",
@@ -916,7 +916,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2021/06/ホワイト・レイヴン、レッド・ダイ-scaled.jpg",
       "mdmsUrl": "https://mdms.jp/scenarios/28",
       "mdmsScore": 3.8,
-      "mdmsReviewCount": 358
+      "mdmsReviewCount": 360
     },
     {
       "code": "M008",
@@ -931,7 +931,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2021/06/マーダーミステリー・オブ・ザ・デッド-scaled.jpg",
       "mdmsUrl": "https://mdms.jp/scenarios/29",
       "mdmsScore": 4.2,
-      "mdmsReviewCount": 481
+      "mdmsReviewCount": 484
     },
     {
       "code": "M007",
@@ -946,7 +946,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2021/01/0RPM7boxtop_3-scaled.jpg",
       "mdmsUrl": "https://mdms.jp/scenarios/80",
       "mdmsScore": 3.5,
-      "mdmsReviewCount": 318
+      "mdmsReviewCount": 320
     },
     {
       "code": "M006",
@@ -961,7 +961,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2021/01/RPM4boxtop.png",
       "mdmsUrl": "https://mdms.jp/scenarios/79",
       "mdmsScore": 4.3,
-      "mdmsReviewCount": 425
+      "mdmsReviewCount": 427
     },
     {
       "code": "M005",
@@ -976,7 +976,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2021/01/RPM6boxtop.png",
       "mdmsUrl": "https://mdms.jp/scenarios/78",
       "mdmsScore": 3.8,
-      "mdmsReviewCount": 309
+      "mdmsReviewCount": 312
     },
     {
       "code": "M004",
@@ -1006,7 +1006,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2021/01/RPM3_boxtop2.png",
       "mdmsUrl": "https://mdms.jp/scenarios/31",
       "mdmsScore": 3.7,
-      "mdmsReviewCount": 375
+      "mdmsReviewCount": 378
     },
     {
       "code": "M002",
@@ -1021,7 +1021,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2021/01/MURDER_bluemoon_top.png",
       "mdmsUrl": "https://mdms.jp/scenarios/70",
       "mdmsScore": 4.3,
-      "mdmsReviewCount": 790
+      "mdmsReviewCount": 794
     },
     {
       "code": "M001",
@@ -1036,7 +1036,7 @@
       "imageUrl": "https://sne-ec.com/wp-content/uploads/2021/01/MURDER_cthulhu_top.png",
       "mdmsUrl": "https://mdms.jp/scenarios/77",
       "mdmsScore": 3.6,
-      "mdmsReviewCount": 435
+      "mdmsReviewCount": 438
     }
   ]
 }
